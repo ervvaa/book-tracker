@@ -13,6 +13,10 @@ export default function Layout() {
                         Home
                     </Link>
 
+                    <Link to="/search" className="hover:text-pink-600 transition">
+                        Search
+                    </Link>
+
                     <Link to="/add" className="hover:text-pink-600 transition">
                         Add Book
                     </Link>

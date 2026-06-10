@@ -3,6 +3,7 @@ import { useReading } from "../context/ReadingContext"
 
 export default function MyList() {
     const { readingList, removeBook, updateBook } = useReading()
+    console.log("Reading list:", readingList)
 
     const [selectedBook, setSelectedBook] = useState(null)
     const [editForm, setEditForm] = useState({

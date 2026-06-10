@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import Home from './pages/Home'
 import MyList from './pages/MyList'
 import AddBook from './pages/AddBook'
+import Search from './pages/Search'
 import NotFound from './pages/NotFound'
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/my-list" element={<MyList />} />
           <Route path="/add" element={<AddBook />} />
+          <Route path="/search" element={<Search />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
